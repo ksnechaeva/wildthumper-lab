@@ -1,0 +1,8 @@
+*
+!src
+!src/**
+!scripts
+!scripts/**
+!wildthumper.parm
+!sitl-start.sh
+**/__pycache__

@@ -1,0 +1,47 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Global Options:
+    Fixed Frame: footprint
+    Background Color: 42; 48; 58
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 0.1
+      Plane Cell Count: 18
+      Reference Frame: footprint
+    - Class: rviz_default_plugins/RobotModel
+      Name: Wild Thumper
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Depth: 1
+      Visual Enabled: true
+      Collision Enabled: false
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: true
+      Show Axes: true
+      Show Arrows: false
+      Show Names: false
+      Marker Scale: 0.06
+      Frames:
+        All Enabled: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Target Frame: footprint
+      Distance: 1.15
+      Pitch: 0.33
+      Yaw: 5.4
+      Focal Point: {X: 0, Y: 0, Z: 0.26}
+Window Geometry:
+  Width: 900
+  Height: 720
