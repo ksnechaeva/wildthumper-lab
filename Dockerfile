@@ -7,8 +7,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certifi
     gz-harmonic ros-humble-ros-gzharmonic ros-humble-rviz2 ros-humble-robot-state-publisher \
     ros-humble-tf2-ros libgz-sim8-dev rapidjson-dev libopencv-dev libgstreamer1.0-dev \
     libgstreamer-plugins-base1.0-dev libjsoncpp-dev libeigen3-dev libgl1-mesa-dri mesa-utils \
-    python3-colcon-common-extensions liburdfdom-tools build-essential cmake git pkg-config \
-    python3-dev python3-pip python3-numpy python3-lxml python3-scipy python3-psutil \
+    python3-colcon-common-extensions liburdfdom-tools build-essential cmake git pkg-config gawk rsync file ccache python-is-python3 \
+    python3-dev python3-pip python3-dateutil python3-pyparsing python3-numpy python3-lxml python3-scipy python3-psutil \
     python3-matplotlib python3-wxgtk4.0 python3-future python3-pexpect python3-serial python3-setuptools python3-wheel \
     xvfb x11vnc openbox xterm xauth dbus-x11 fonts-dejavu-core locales && rm -rf /var/lib/apt/lists/*
 RUN python3 -m pip install --no-cache-dir 'empy==3.3.4' pexpect pymavlink MAVProxy \
