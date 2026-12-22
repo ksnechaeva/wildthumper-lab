@@ -6,8 +6,6 @@
 
 https://github.com/user-attachments/assets/1e3b68d9-a1ca-47b3-a55c-49c3587bc37f
 
-[Открыть видео отдельно · 1:32](https://github.com/user-attachments/assets/1e3b68d9-a1ca-47b3-a55c-49c3587bc37f)
-
 Манипулятор жёстко закреплён на верхней площадке Wild Thumper. В Gazebo видно, как робот движется по сцене. В RViz2 за точку отсчёта взята платформа, поэтому удобно следить за движением руки относительно корпуса. Углы суставов приходят из Gazebo в `/joint_states`, а `robot_state_publisher` по ним обновляет дерево TF.
 
 ## Подготовка
